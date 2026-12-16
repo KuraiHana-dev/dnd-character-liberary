@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/cmake_install.cmake",
+		"G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

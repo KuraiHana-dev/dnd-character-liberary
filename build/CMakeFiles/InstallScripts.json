@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"G:/My Drive/D&d/dnd_character liberary/build/cmake_install.cmake",
+		"G:/My Drive/D&d/dnd_character liberary/build/src/cmake_install.cmake",
+		"G:/My Drive/D&d/dnd_character liberary/build/examples/cmake_install.cmake",
+		"G:/My Drive/D&d/dnd_character liberary/build/tests/cmake_install.cmake",
+		"G:/My Drive/D&d/dnd_character liberary/build/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

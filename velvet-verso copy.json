@@ -1,0 +1,415 @@
+{
+  "kind": "dnd-character",
+  "version": 1,
+  "character": {
+    "id": "5e1b1cf0-0d82-4e20-901a-f7f7a34f2581",
+    "name": "Velvet Verso ",
+    "edition": "2014",
+    "version": 1,
+    "createdAt": "2026-12-07T20:35:43.259Z",
+    "updatedAt": "2026-12-07T21:31:20.284Z",
+    "classes": [
+      {
+        "classId": "bard",
+        "subclassId": null,
+        "level": 1,
+        "hitPointsPerLevel": [
+          5
+        ]
+      }
+    ],
+    "raceId": "yuan-ti-vgm",
+    "subraceId": null,
+    "backgroundId": "entertainer",
+    "abilities": {
+      "str": 8,
+      "dex": 14,
+      "con": 13,
+      "int": 12,
+      "wis": 10,
+      "cha": 15
+    },
+    "abilityMethod": "standard",
+    "abilityRolls": [],
+    "abilityRollAssignment": {},
+    "raceAsiChoice": {},
+    "traitChoices": {
+      "background:entertainer:tool:0:0": "Lute"
+    },
+    "asiChoices": [],
+    "featIds": [],
+    "featAsiChoices": {},
+    "backgroundAsiChoice": {},
+    "featChoices": {},
+    "weaponMasteries": [],
+    "skillProficiencies": [
+      "Acrobatics",
+      "Performance",
+      "Deception",
+      "Persuasion",
+      "Insight"
+    ],
+    "skillExpertise": [],
+    "savingThrowProficiencies": [],
+    "toolProficiencies": [
+      "Disguise kit",
+      "Lute"
+    ],
+    "languages": [],
+    "otherProficiencies": [],
+    "hitPoints": {
+      "current": 9,
+      "temporary": 0,
+      "bonusMax": 0
+    },
+    "hitDiceSpent": {},
+    "deathSaves": {
+      "successes": 0,
+      "failures": 0
+    },
+    "slotsSpent": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pactSlotsSpent": 0,
+    "featureUses": {},
+    "concentratingOn": null,
+    "conditions": [],
+    "inspiration": false,
+    "exhaustion": 0,
+    "spells": [
+      {
+        "spellId": "poison-spray",
+        "prepared": true,
+        "alwaysPrepared": true,
+        "source": "effect:trait:yuan-ti-vgm:Innate Spellcasting#poison-spray"
+      },
+      {
+        "spellId": "animal-friendship",
+        "prepared": true,
+        "alwaysPrepared": true,
+        "source": "effect:trait:yuan-ti-vgm:Innate Spellcasting#animal-friendship"
+      },
+      {
+        "spellId": "mage-hand",
+        "prepared": true,
+        "alwaysPrepared": true,
+        "source": "bard"
+      },
+      {
+        "spellId": "vicious-mockery",
+        "prepared": true,
+        "alwaysPrepared": true,
+        "source": "bard"
+      },
+      {
+        "spellId": "dissonant-whispers",
+        "prepared": true,
+        "alwaysPrepared": false,
+        "source": "bard"
+      },
+      {
+        "spellId": "faerie-fire",
+        "prepared": true,
+        "alwaysPrepared": false,
+        "source": "bard"
+      },
+      {
+        "spellId": "cure-wounds",
+        "prepared": true,
+        "alwaysPrepared": false,
+        "source": "bard"
+      },
+      {
+        "spellId": "disguise-self",
+        "prepared": true,
+        "alwaysPrepared": false,
+        "source": "bard"
+      }
+    ],
+    "inventory": [
+      {
+        "uid": "a8f78709-f448-4986-93d7-79ae295d3dd2",
+        "itemId": "rapier",
+        "name": "Rapier",
+        "quantity": 1,
+        "weightLb": 2,
+        "costGp": 25,
+        "kind": "weapon",
+        "equipped": true,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "rapier",
+          "name": "Rapier",
+          "kind": "weapon",
+          "category": "martial",
+          "rangeType": "melee",
+          "cost": "25 gp",
+          "costGp": 25,
+          "damage": "1d8",
+          "damageType": "piercing",
+          "weight": "2 lb.",
+          "weightLb": 2,
+          "properties": [
+            "Finesse"
+          ],
+          "source": "Player's Handbook"
+        }
+      },
+      {
+        "uid": "c7d1f8fd-6dad-42a0-aa74-f7cdae36ee32",
+        "itemId": "entertainer-s-pack",
+        "name": "Entertainer's Pack",
+        "quantity": 1,
+        "weightLb": 38,
+        "costGp": 40,
+        "kind": "gear",
+        "equipped": false,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "entertainer-s-pack",
+          "name": "Entertainer's Pack",
+          "kind": "gear",
+          "category": "Equipment Packs",
+          "cost": "40 gp",
+          "costGp": 40,
+          "weight": "38 lb.",
+          "weightLb": 38,
+          "description": "",
+          "source": "adventuring-gear"
+        }
+      },
+      {
+        "uid": "0da087a8-119c-47d0-b6b9-e6361340ebc7",
+        "itemId": "lute",
+        "name": "Lute",
+        "quantity": 1,
+        "weightLb": 2,
+        "costGp": 35,
+        "kind": "gear",
+        "equipped": false,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "lute",
+          "name": "Lute",
+          "kind": "gear",
+          "category": "Musical Instrument",
+          "cost": "35 gp",
+          "costGp": 35,
+          "weight": "2 lb.",
+          "weightLb": 2,
+          "description": "",
+          "source": "tools"
+        }
+      },
+      {
+        "uid": "f9401da9-8cfd-45a7-8917-4c024975818f",
+        "itemId": "leather",
+        "name": "Leather",
+        "quantity": 1,
+        "weightLb": 10,
+        "costGp": 10,
+        "kind": "armor",
+        "equipped": true,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "leather",
+          "name": "Leather",
+          "kind": "armor",
+          "category": "light",
+          "baseAc": 11,
+          "addDex": true,
+          "maxDex": null,
+          "strengthRequired": 0,
+          "stealthDisadvantage": false,
+          "cost": "10 gp",
+          "costGp": 10,
+          "weight": "10 lb.",
+          "weightLb": 10,
+          "source": "Player's Handbook"
+        }
+      },
+      {
+        "uid": "955fa285-3cc4-4551-94a6-9588c2b00baa",
+        "itemId": "dagger",
+        "name": "Dagger",
+        "quantity": 1,
+        "weightLb": 1,
+        "costGp": 2,
+        "kind": "weapon",
+        "equipped": true,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "dagger",
+          "name": "Dagger",
+          "kind": "weapon",
+          "category": "simple",
+          "rangeType": "melee",
+          "cost": "2 gp",
+          "costGp": 2,
+          "damage": "1d4",
+          "damageType": "piercing",
+          "weight": "1 lb.",
+          "weightLb": 1,
+          "properties": [
+            "Finesse",
+            "light",
+            "thrown (20/60)"
+          ],
+          "source": "Player's Handbook"
+        }
+      },
+      {
+        "uid": "bba53119-59e3-44f1-8b0b-aa2533c78ce8",
+        "itemId": "lute",
+        "name": "Lute",
+        "quantity": 1,
+        "weightLb": 2,
+        "costGp": 35,
+        "kind": "gear",
+        "equipped": false,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "lute",
+          "name": "Lute",
+          "kind": "gear",
+          "category": "Musical Instrument",
+          "cost": "35 gp",
+          "costGp": 35,
+          "weight": "2 lb.",
+          "weightLb": 2,
+          "description": "",
+          "source": "tools"
+        }
+      },
+      {
+        "uid": "06be9674-7a2a-4621-9e92-e08da354f24d",
+        "itemId": "custom",
+        "name": "Favor of an admirer (love letter, lock of hair, or trinket)",
+        "quantity": 1,
+        "weightLb": 0,
+        "costGp": 0,
+        "kind": "custom",
+        "equipped": false,
+        "attuned": false,
+        "notes": ""
+      },
+      {
+        "uid": "702b34e0-df1b-4211-aeac-4b02b5b3cd8b",
+        "itemId": "costume",
+        "name": "Costume",
+        "quantity": 1,
+        "weightLb": 4,
+        "costGp": 5,
+        "kind": "gear",
+        "equipped": false,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "costume",
+          "name": "Costume",
+          "kind": "gear",
+          "category": "Clothes",
+          "cost": "5 gp",
+          "costGp": 5,
+          "weight": "4 lb.",
+          "weightLb": 4,
+          "description": "",
+          "source": "adventuring-gear"
+        }
+      },
+      {
+        "uid": "ca202fdc-d745-4494-b322-0efe6a303f11",
+        "itemId": "pouch",
+        "name": "Pouch",
+        "quantity": 1,
+        "weightLb": 1,
+        "costGp": 0.5,
+        "kind": "gear",
+        "equipped": false,
+        "attuned": false,
+        "notes": "",
+        "meta": {
+          "id": "pouch",
+          "name": "Pouch",
+          "kind": "gear",
+          "category": "Containers",
+          "cost": "5 sp",
+          "costGp": 0.5,
+          "weight": "1 lb.",
+          "weightLb": 1,
+          "description": "* *A cloth or leather pouch can hold up to 20 sling bullets or 50 blowgun needles, among other things. A compartmentalized pouch for holding spell components is called a component pouch.",
+          "source": "adventuring-gear"
+        }
+      }
+    ],
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 15,
+      "pp": 0
+    },
+    "details": {
+      "alignment": "Chaotic neutral",
+      "personality": "I turn almost every situation into a performance. Even when I am lying, flirting, arguing or negotiating, I want an audience.\nI collect admirers, friends and useful connections wherever I go. I enjoy being loved, but I also know exactly how to use that affection to my advantage.",
+      "ideals": "Legacy: Death is inevitable, but being forgotten is a choice. I will make the world remember my name.\nFreedom: Nobody owns me, controls me or decides what I am allowed to become.",
+      "bonds": "My music is more than entertainment. It is the one thing connecting my current life to memories I cannot explain.\nI will protect the few people who genuinely believe in me, even if doing so costs me an opportunity for greatness.",
+      "flaws": "I cannot stand being ignored, overshadowed or humiliated. I will take ridiculous risks to reclaim attention.\nI am arrogant, impulsive and terrible at admitting when I am wrong. I often mistake admiration for genuine affection.",
+      "appearance": "An elegant and striking Yuan-ti Pureblood whose appearance shifts effortlessly between masculine and feminine forms. Their features can change from a sharp jawline, defined cheekbones and a more angular build to softer facial contours, delicate features and a graceful silhouette. They often blend elements of both, making their appearance difficult to categorise. Their smooth skin has a subtle, almost unnatural sheen, while their captivating eyes have narrow, serpentine pupils that hint at their Yuan-ti heritage. They move with fluid, deliberate grace, carrying themselves with theatrical confidence. They favour luxurious fabrics, extravagant outfits and elaborate jewellery, often mixing traditionally masculine and feminine styles. Every detail of their appearance is carefully chosen to command attention, charm others and make them unforgettable.",
+      "portrait": "",
+      "backstory": "Velvet Verso, Verso the Velvet Voice, Verso the Velvet Vixen, Verso the Velvet Viper\n\nNobody knows exactly where the performer came from, least of all the performer themselves.\n\nThey are a Yuan-ti Pureblood, but their origins seem to reach much further back than their current life. They have memories of places they have never visited, faces belonging to people who died centuries ago, and songs whose melodies seem older than the kingdoms in which they are performed. Sometimes they remember being someone entirely different; sometimes they remember being created rather than born.\n\nTheir memories suggest a connection to an ancient magical being, perhaps a deity, a demon, a celestial, or an ancient spirit associated with music and memory. Whether they were created through a ritual, reincarnated from an ancient soul, or brought into existence through some extraordinary magical event remains unclear.\n\nThey have never been particularly interested in finding a straightforward answer. When people ask about their origins, they tell increasingly extravagant stories, each more unbelievable than the last, usually with a smile and a joke that makes it impossible to tell whether any of them are true.\n\nTheir extraordinary musical talent was eventually recognised by a mysterious mentor, a being who seemed to know far more about them than they were willing to reveal. Under this mentor's guidance, they learned to turn music, words and performance into something more powerful than entertainment: magic capable of influencing emotions, bending decisions and altering how people remember events.\n\nThey discovered that audiences were remarkably easy to captivate, and that admiration could be turned into influence, influence into wealth, and wealth into access to people with real power.\n\nBefore long, performing was no longer simply something they enjoyed. It became an obsession. They wanted their name remembered long after their death, their songs performed for generations, their image immortalised in statues and theatres, and their legend so great that people might one day worship them.\n\nThey became charming, theatrical, flirtatious, arrogant and unpredictable, always hungry for another audience and another opportunity to impress. They are willing to lie, manipulate, steal ideas, ruin rivals and make dangerous bargains to get closer to greatness.\n\nTheir past contains crimes they would rather keep buried, and there may already be a supernatural bargain whose consequences they do not fully understand.\n\nYet beneath the carefully constructed persona lies a person who no longer knows which memories are truly theirs, or whether there is an original identity left to discover.\n\nThey fear being forgotten more than almost anything else. They want to become immortal through their legacy, but perhaps the greatest irony is that they are slowly losing the ability to remember who they were in the first place.\n\nDespite their selfishness and ambition, they can become fiercely protective of the few people who genuinely matter to them. They may sacrifice a career opportunity to protect a close companion, mentor someone with talent, or spend absurd amounts of money celebrating a friend's success.\n\nThey don't necessarily know what makes them who they are, but they are determined that the world will never forget the person they have chosen to become.",
+      "notes": ""
+    },
+    "rules": {
+      "encumbrance": false,
+      "variantEncumbrance": false,
+      "coinWeight": true,
+      "materialComponents": false,
+      "maxLevel": 20,
+      "multiclassing": true,
+      "feats": true,
+      "ignorePrerequisites": false,
+      "hitPointMethod": "roll"
+    },
+    "defenses": {
+      "resistances": [],
+      "immunities": [],
+      "vulnerabilities": [],
+      "conditionImmunities": [],
+      "resolved": []
+    },
+    "levelingMethod": "milestone",
+    "xp": 0,
+    "builderComplete": true,
+    "manualEdits": [],
+    "startingEquipment": {
+      "mode": "kit",
+      "kitUids": [
+        "a8f78709-f448-4986-93d7-79ae295d3dd2",
+        "c7d1f8fd-6dad-42a0-aa74-f7cdae36ee32",
+        "0da087a8-119c-47d0-b6b9-e6361340ebc7",
+        "f9401da9-8cfd-45a7-8917-4c024975818f",
+        "955fa285-3cc4-4551-94a6-9588c2b00baa",
+        "bba53119-59e3-44f1-8b0b-aa2533c78ce8",
+        "06be9674-7a2a-4621-9e92-e08da354f24d",
+        "702b34e0-df1b-4211-aeac-4b02b5b3cd8b",
+        "ca202fdc-d745-4494-b322-0efe6a303f11"
+      ],
+      "gp": 15
+    }
+  }
+}

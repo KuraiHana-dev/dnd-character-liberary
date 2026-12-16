@@ -1,0 +1,15 @@
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/uninstall.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/edit_cache.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/rebuild_cache.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/list_install_components.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/install.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/install/local.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/CMakeFiles/install/strip.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/glfw.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/update_mappings.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/edit_cache.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/rebuild_cache.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/list_install_components.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/install.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/install/local.dir
+G:/My Drive/D&d/dnd_character liberary/glfw-3.5.1/build/src/CMakeFiles/install/strip.dir

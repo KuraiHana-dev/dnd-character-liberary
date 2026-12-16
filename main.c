@@ -1,102 +1,86 @@
+#include "raylib.h"
+#include "cJSON/cJSON.h"
+#include <dirent.h>
 #include <stdio.h>
+#include <string.h>
 #include <stdlib.h>
-#include "cJSON.h"
+#include <sys/stat.h>
+#define MAX_CHARACTERS 100
+#define MAX_FILENAME 512
 
-int main(void)
+typedef struct {
+    char names[MAX_CHARACTERS][MAX_FILENAME];
+    int count;
+} CharacterList;
+
+CharacterList get_character_names(void)
 {
+    CharacterList list = {0};
 
-    FILE *fp = fopen("velvet-verso.json", "rb");
+    struct dirent *de;
+    struct stat path_stat;
+    DIR *dr = opendir(".");
 
-    if (fp == NULL)
+    if (dr == NULL)
     {
-        printf("Error: Unable to open the file.\n");
-        return 1;
+        perror("opendir");
+        return list;
     }
 
-    fseek(fp, 0, SEEK_END);
-    long file_size = ftell(fp);
-    rewind(fp);
-
-    if (file_size < 0)
+    while ((de = readdir(dr)) != NULL)
     {
-        printf("Error: Unable to determine file size.\n");
-        fclose(fp);
-        return 1;
-    }
+        if (strcmp(de->d_name, ".") == 0 ||
+            strcmp(de->d_name, "..") == 0)
+            continue;
 
-    char *buffer = malloc((size_t)file_size + 1);
-
-    if (buffer == NULL)
-    {
-        printf("Error: Memory allocation failed.\n");
-        fclose(fp);
-        return 1;
-    }
-
-    size_t bytes_read = fread(buffer, 1, (size_t)file_size, fp);
-
-    fclose(fp);
-
-    if (bytes_read != (size_t)file_size)
-    {
-        printf("Error: Failed to read the entire file.\n");
-        free(buffer);
-        return 1;
-    }
-
-    buffer[bytes_read] = '\0';
-
-    cJSON *json = cJSON_Parse(buffer);
-
-    if (json == NULL)
-    {
-        const char *error_ptr = cJSON_GetErrorPtr();
-
-        if (error_ptr != NULL)
+        if (stat(de->d_name, &path_stat) == 0 &&
+            S_ISREG(path_stat.st_mode))
         {
-            printf("JSON parsing failed near: %.30s\n", error_ptr);
-        }
-        else
-        {
-            printf("Unknown JSON parsing error.\n");
-        }
+            size_t len = strlen(de->d_name);
 
-        free(buffer);
-        return 1;
-    }
-    cJSON *character = cJSON_GetObjectItemCaseSensitive(json, "character");
-
-    if (cJSON_IsObject(character))
-    {
-
-        cJSON *name = cJSON_GetObjectItemCaseSensitive(character, "name");
-
-        if (cJSON_IsString(name) && name->valuestring != NULL)
-        {
-            printf("Name : %s\n", name->valuestring);
-        }
-        cJSON *classes = cJSON_GetObjectItemCaseSensitive(character, "classes");
-        if (cJSON_IsArray(classes))
-        {
-            cJSON *firstclass = cJSON_GetArrayItem(classes, 0);
-            if (cJSON_IsObject(firstclass))
+            if (len >= 5 &&
+                strcmp(de->d_name + len - 5, ".json") == 0)
             {
-                cJSON *classname = cJSON_GetObjectItemCaseSensitive(firstclass,"classId");
-                if (cJSON_IsString(classname))
+                if (list.count < MAX_CHARACTERS)
                 {
-                   printf("ClassName: %s\n", classname->valuestring);
-                }
-                cJSON *level = cJSON_GetObjectItemCaseSensitive(firstclass,"level");
-                if (cJSON_IsNumber(level))
-                {
-                    printf("    Level: %d\n", level ->valueint);
+                    snprintf(list.names[list.count],
+                             MAX_FILENAME, "%s", de->d_name);
+
+                    list.count++;
                 }
             }
         }
     }
 
-    cJSON_Delete(json);
-    free(buffer);
+    closedir(dr);
+    return list;
+}
+int main(void)
+{
+    CharacterList characters = get_character_names();
 
+    for (int i = 0; i < characters.count; i++)
+    {
+        printf("Character %d: %s\n",
+               i, characters.names[i]);
+    }
+
+    
+    InitWindow(640, 480, "charater list");
+    SetTargetFPS(60);
+    while (!WindowShouldClose())
+    {
+        BeginDrawing();
+        ClearBackground(RAYWHITE);
+        int lineheight =20;
+        for(int i = 0; i < characters.count; i++){
+            DrawText(characters.names[i],lineheight,0 + ((i*lineheight)+2),lineheight,BLACK);
+        }
+        
+        EndDrawing();
+    }
+
+    CloseWindow();
     return 0;
 }
+
